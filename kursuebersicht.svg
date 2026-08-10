@@ -1,0 +1,180 @@
+<svg viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="900" height="900" fill="#ffffff"/>
+
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#111111">Python-Grundkurs – Kursüberblick</text>
+  <text x="20" y="46" font-size="12" fill="#555555">Reihenfolge = tatsächliche Unterrichtsreihenfolge. Blöcke mit "eingeschoben" wurden nachträglich zwischen bestehende Blöcke gesetzt.</text>
+
+  <!-- Legende -->
+  <g font-size="11" fill="#333333">
+    <rect x="20" y="60" width="12" height="12" fill="#4a7ddb"/><text x="38" y="70">Grundlagen</text>
+    <rect x="150" y="60" width="12" height="12" fill="#d98c00"/><text x="168" y="70">Kontrollfluss</text>
+    <rect x="290" y="60" width="12" height="12" fill="#2f9e44"/><text x="308" y="70">Datenstrukturen</text>
+    <rect x="440" y="60" width="12" height="12" fill="#7c3aed"/><text x="458" y="70">Funktionen &amp; Scopes</text>
+    <rect x="610" y="60" width="12" height="12" fill="#d94a4a"/><text x="628" y="70">Robustheit</text>
+    <rect x="720" y="60" width="12" height="12" fill="#0f9488"/><text x="738" y="70">OOP</text>
+    <rect x="790" y="60" width="12" height="12" fill="#4338ca"/><text x="808" y="70">Module &amp; Funktional</text>
+  </g>
+
+  <!-- Zeilen -->
+  <g font-size="12">
+    <!-- 1 -->
+    <rect x="20" y="100" width="6" height="22" fill="#4a7ddb"/>
+    <text x="34" y="116" font-weight="bold" fill="#111111">01_setup</text>
+    <text x="300" y="116" fill="#555555">PyCharm-Setup, erstes Skript</text>
+
+    <!-- 2 -->
+    <rect x="20" y="126" width="6" height="22" fill="#4a7ddb"/>
+    <text x="34" y="142" font-weight="bold" fill="#111111">02_variablen</text>
+    <text x="300" y="142" fill="#555555">Datentypen, f-Strings, type()</text>
+
+    <!-- 3 -->
+    <rect x="20" y="152" width="6" height="22" fill="#4a7ddb"/>
+    <text x="34" y="168" font-weight="bold" fill="#111111">02_a_Variablen</text>
+    <text x="300" y="168" fill="#555555">id()/Wert/Typ, is vs. ==</text>
+    <rect x="790" y="152" width="90" height="22" rx="4" fill="#f0f0f0" stroke="#999999"/>
+    <text x="797" y="168" font-size="10" fill="#666666">eingeschoben</text>
+
+    <!-- 4 -->
+    <rect x="20" y="178" width="6" height="22" fill="#4a7ddb"/>
+    <text x="34" y="194" font-weight="bold" fill="#111111">03_operatoren</text>
+    <text x="300" y="194" fill="#555555">Rechnen, Vergleichen, Strings verketten</text>
+
+    <!-- 5 -->
+    <rect x="20" y="204" width="6" height="22" fill="#d98c00"/>
+    <text x="34" y="220" font-weight="bold" fill="#111111">04_kontrollstrukturen</text>
+    <text x="300" y="220" fill="#555555">if / elif / else</text>
+
+    <!-- 6 -->
+    <rect x="20" y="230" width="6" height="22" fill="#d98c00"/>
+    <text x="34" y="246" font-weight="bold" fill="#111111">05_schleifen</text>
+    <text x="300" y="246" fill="#555555">for / while, range()</text>
+
+    <!-- 7 -->
+    <rect x="20" y="256" width="6" height="22" fill="#d98c00"/>
+    <text x="34" y="272" font-weight="bold" fill="#111111">06_zahlenraten</text>
+    <text x="300" y="272" fill="#555555">Struktogramm → Code</text>
+
+    <!-- 8 -->
+    <rect x="20" y="282" width="6" height="22" fill="#2f9e44"/>
+    <text x="34" y="298" font-weight="bold" fill="#111111">07_listen</text>
+    <text x="300" y="298" fill="#555555">Listen, Index, append()</text>
+
+    <!-- 9 -->
+    <rect x="20" y="308" width="6" height="22" fill="#7c3aed"/>
+    <text x="34" y="324" font-weight="bold" fill="#111111">08_funktionen</text>
+    <text x="300" y="324" fill="#555555">def, Parameter, return, pass</text>
+
+    <!-- 10 -->
+    <rect x="20" y="334" width="6" height="22" fill="#7c3aed"/>
+    <text x="34" y="350" font-weight="bold" fill="#111111">09_scopes</text>
+    <text x="300" y="350" fill="#555555">Scopes, global/nonlocal, Closures</text>
+
+    <!-- 11 -->
+    <rect x="20" y="360" width="6" height="22" fill="#2f9e44"/>
+    <text x="34" y="376" font-weight="bold" fill="#111111">10_strings</text>
+    <text x="300" y="376" fill="#555555">String-Methoden, Slicing</text>
+
+    <!-- 12 -->
+    <rect x="20" y="386" width="6" height="22" fill="#2f9e44"/>
+    <text x="34" y="402" font-weight="bold" fill="#111111">11_dictionaries</text>
+    <text x="300" y="402" fill="#555555">dict, get(), items()</text>
+
+    <!-- 13 -->
+    <rect x="20" y="412" width="6" height="22" fill="#7c3aed"/>
+    <text x="34" y="428" font-weight="bold" fill="#111111">11_a_parameter_mutable</text>
+    <text x="300" y="428" fill="#555555">mutable/immutable als Parameter</text>
+    <rect x="790" y="412" width="90" height="22" rx="4" fill="#f0f0f0" stroke="#999999"/>
+    <text x="797" y="428" font-size="10" fill="#666666">eingeschoben</text>
+
+    <!-- 14 -->
+    <rect x="20" y="438" width="6" height="22" fill="#2f9e44"/>
+    <text x="34" y="454" font-weight="bold" fill="#111111">12_tupel</text>
+    <text x="300" y="454" fill="#555555">Tupel, Unpacking</text>
+
+    <!-- 15 -->
+    <rect x="20" y="464" width="6" height="22" fill="#2f9e44"/>
+    <text x="34" y="480" font-weight="bold" fill="#111111">13_sets</text>
+    <text x="300" y="480" fill="#555555">Mengen, |, &amp;, -</text>
+
+    <!-- 16 -->
+    <rect x="20" y="490" width="6" height="22" fill="#d94a4a"/>
+    <text x="34" y="506" font-weight="bold" fill="#111111">14_exceptions</text>
+    <text x="300" y="506" fill="#555555">try / except / raise</text>
+
+    <!-- 17 -->
+    <rect x="20" y="516" width="6" height="22" fill="#d94a4a"/>
+    <text x="34" y="532" font-weight="bold" fill="#111111">15_dateien</text>
+    <text x="300" y="532" fill="#555555">Dateien lesen/schreiben</text>
+
+    <!-- 18 -->
+    <rect x="20" y="542" width="6" height="22" fill="#d94a4a"/>
+    <text x="34" y="558" font-weight="bold" fill="#111111">15_a_csv</text>
+    <text x="300" y="558" fill="#555555">CSV-Dateien</text>
+    <rect x="790" y="542" width="90" height="22" rx="4" fill="#f0f0f0" stroke="#999999"/>
+    <text x="797" y="558" font-size="10" fill="#666666">eingeschoben</text>
+
+    <!-- 19 -->
+    <rect x="20" y="568" width="6" height="22" fill="#2f9e44"/>
+    <text x="34" y="584" font-weight="bold" fill="#111111">16_list_comprehensions</text>
+    <text x="300" y="584" fill="#555555">Comprehensions statt Schleife+append()</text>
+
+    <!-- 20 -->
+    <rect x="20" y="594" width="6" height="22" fill="#0f9488"/>
+    <text x="34" y="610" font-weight="bold" fill="#111111">17_klassen</text>
+    <text x="300" y="610" fill="#555555">Klassen Teil 1: class, __init__, Methoden</text>
+
+    <!-- 21 -->
+    <rect x="20" y="620" width="6" height="22" fill="#0f9488"/>
+    <text x="34" y="636" font-weight="bold" fill="#111111">17_b_klassen_getter_setter</text>
+    <text x="300" y="636" fill="#555555">Klassen Teil 2: Getter/Setter, @property</text>
+
+    <!-- 22 -->
+    <rect x="20" y="646" width="6" height="22" fill="#0f9488"/>
+    <text x="34" y="662" font-weight="bold" fill="#111111">17_c_klassen_konstruktor</text>
+    <text x="300" y="662" fill="#555555">Klassen Teil 3: Konstruktor "überladen"</text>
+
+    <!-- 23 -->
+    <rect x="20" y="672" width="6" height="22" fill="#0f9488"/>
+    <text x="34" y="688" font-weight="bold" fill="#111111">17_d_klassen_static_class</text>
+    <text x="300" y="688" fill="#555555">Klassen Teil 4: @staticmethod/@classmethod</text>
+
+    <!-- 24 -->
+    <rect x="20" y="698" width="6" height="22" fill="#0f9488"/>
+    <text x="34" y="714" font-weight="bold" fill="#111111">17_e_klassen_dunder_slots</text>
+    <text x="300" y="714" fill="#555555">Klassen Teil 5: Dunder-Methoden, __slots__</text>
+
+    <!-- 25 -->
+    <rect x="20" y="724" width="6" height="22" fill="#0f9488"/>
+    <text x="34" y="740" font-weight="bold" fill="#111111">18_vererbung</text>
+    <text x="300" y="740" fill="#555555">Vererbung, super(), Polymorphismus</text>
+
+    <!-- 26 -->
+    <rect x="20" y="750" width="6" height="22" fill="#0f9488"/>
+    <text x="34" y="766" font-weight="bold" fill="#111111">18_a_abstrakte_klassen</text>
+    <text x="300" y="766" fill="#555555">Abstrakte Klassen, Interfaces</text>
+    <rect x="790" y="750" width="90" height="22" rx="4" fill="#f0f0f0" stroke="#999999"/>
+    <text x="797" y="766" font-size="10" fill="#666666">eingeschoben</text>
+
+    <!-- 27 -->
+    <rect x="20" y="776" width="6" height="22" fill="#4338ca"/>
+    <text x="34" y="792" font-weight="bold" fill="#111111">19_module</text>
+    <text x="300" y="792" fill="#555555">Eigene Module, import</text>
+
+    <!-- 28 -->
+    <rect x="20" y="802" width="6" height="22" fill="#4338ca"/>
+    <text x="34" y="818" font-weight="bold" fill="#111111">19_a_pakete</text>
+    <text x="300" y="818" fill="#555555">Pakete, __init__.py, Re-Export</text>
+    <rect x="790" y="802" width="90" height="22" rx="4" fill="#f0f0f0" stroke="#999999"/>
+    <text x="797" y="818" font-size="10" fill="#666666">eingeschoben</text>
+
+    <!-- 29 -->
+    <rect x="20" y="828" width="6" height="22" fill="#4338ca"/>
+    <text x="34" y="844" font-weight="bold" fill="#111111">20_generatoren</text>
+    <text x="300" y="844" fill="#555555">yield, Generatoren</text>
+
+    <!-- 30 -->
+    <rect x="20" y="854" width="6" height="22" fill="#4338ca"/>
+    <text x="34" y="870" font-weight="bold" fill="#111111">21_lambda</text>
+    <text x="300" y="870" fill="#555555">lambda, map/filter/sorted</text>
+  </g>
+</svg>

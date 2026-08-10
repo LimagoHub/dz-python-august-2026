@@ -1,0 +1,51 @@
+<svg viewBox="0 0 620 420" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="620" height="420" fill="#ffffff"/>
+
+  <!-- Setup -->
+  <rect x="20" y="20" width="580" height="40" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="310" y="45" font-size="13" text-anchor="middle" fill="#1a1a1a">zufallszahl ← 623</text>
+
+  <!-- Schleifenrumpf (Inhalt, indent ab x=40) -->
+  <!-- seq1 -->
+  <line x1="40" y1="70" x2="600" y2="70" stroke="#333333" stroke-width="1.5"/>
+  <line x1="40" y1="120" x2="600" y2="120" stroke="#333333" stroke-width="1.5"/>
+  <text x="320" y="100" font-size="13" text-anchor="middle" fill="#1a1a1a">Ausgabe: "Bitte geben Sie eine Zahl zwischen 1 und 1000 ein."</text>
+
+  <!-- seq2 -->
+  <line x1="40" y1="154" x2="600" y2="154" stroke="#333333" stroke-width="1.5"/>
+  <text x="320" y="141" font-size="13" text-anchor="middle" fill="#1a1a1a">Eingabe: versuch</text>
+
+  <!-- Auswahl 1: versuch < zufallszahl -->
+  <path d="M40,154 L320,188 L600,154" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <text x="320" y="170" font-size="13" text-anchor="middle" fill="#1a1a1a">versuch &lt; zufallszahl ?</text>
+  <text x="70" y="200" font-size="12" fill="#555555">ja</text>
+  <text x="565" y="200" font-size="12" fill="#555555">nein</text>
+  <line x1="320" y1="188" x2="320" y2="238" stroke="#333333" stroke-width="1.5"/>
+  <line x1="40" y1="238" x2="600" y2="238" stroke="#333333" stroke-width="1.5"/>
+  <text x="180" y="216" font-size="12" text-anchor="middle" fill="#1a1a1a">Ausgabe:</text>
+  <text x="180" y="231" font-size="12" text-anchor="middle" fill="#1a1a1a">"Ihre Zahl ist zu klein"</text>
+  <text x="460" y="216" font-size="12" text-anchor="middle" fill="#999999">—</text>
+
+  <!-- Auswahl 2: versuch > zufallszahl -->
+  <path d="M40,238 L320,272 L600,238" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <text x="320" y="254" font-size="13" text-anchor="middle" fill="#1a1a1a">versuch &gt; zufallszahl ?</text>
+  <text x="70" y="284" font-size="12" fill="#555555">ja</text>
+  <text x="565" y="284" font-size="12" fill="#555555">nein</text>
+  <line x1="320" y1="272" x2="320" y2="322" stroke="#333333" stroke-width="1.5"/>
+  <text x="180" y="300" font-size="12" text-anchor="middle" fill="#1a1a1a">Ausgabe:</text>
+  <text x="180" y="315" font-size="12" text-anchor="middle" fill="#1a1a1a">"Ihre Zahl ist zu groß"</text>
+  <text x="460" y="300" font-size="12" text-anchor="middle" fill="#999999">—</text>
+
+  <!-- Aeusserer Rahmen der fussgesteuerten Schleife (wiederhole ... bis) -->
+  <line x1="20" y1="70" x2="40" y2="70" stroke="#333333" stroke-width="1.5"/>
+  <line x1="40" y1="70" x2="40" y2="322" stroke="#333333" stroke-width="1.5"/>
+  <line x1="20" y1="70" x2="20" y2="358" stroke="#333333" stroke-width="1.5"/>
+  <line x1="600" y1="70" x2="600" y2="358" stroke="#333333" stroke-width="1.5"/>
+  <line x1="20" y1="322" x2="600" y2="322" stroke="#333333" stroke-width="1.5"/>
+  <line x1="20" y1="358" x2="600" y2="358" stroke="#333333" stroke-width="1.5"/>
+  <text x="310" y="344" font-size="13" text-anchor="middle" fill="#1a1a1a" font-weight="bold">wiederhole, bis versuch = zufallszahl</text>
+
+  <!-- Abschluss -->
+  <rect x="20" y="368" width="580" height="40" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="310" y="393" font-size="13" text-anchor="middle" fill="#1a1a1a">Ausgabe: "Sie haben die Zahl geraten"</text>
+</svg>
