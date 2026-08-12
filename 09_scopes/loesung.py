@@ -12,11 +12,11 @@ zeige_lokal()
 #                 auskommentieren.
 
 
-punktestand = 0
+punktestand = 0 #global
 
 
 def punktestand_lokal_erhoehen():
-    punktestand = 100  # neue LOKALE Variable, verdeckt die globale
+    punktestand = 100  # neue LOKALE Variable, verdeckt die globale (shadowing)
     print("innen (lokal):", punktestand)
 
 
@@ -48,7 +48,35 @@ def erstelle_zaehler():
     return zaehle
 
 
-zaehler = erstelle_zaehler()
-print(zaehler())
-print(zaehler())
-print(zaehler())
+x = 0
+
+
+def xyz():
+    x = 0
+
+def main():
+    zaehler = erstelle_zaehler()
+    print(zaehler)
+    print(zaehler())
+    zaehler = erstelle_zaehler()
+    print(zaehler())
+    print(zaehler())
+    zaehler = None
+
+main()
+
+
+def MeinSpiel():
+    gameover = False
+    def play():
+        nonlocal gameover
+        #while (not gameover):
+        print("play")
+
+    def checkGameOver():
+        nonlocal gameover
+        gameover = True
+
+    return play
+
+print(MeinSpiel())

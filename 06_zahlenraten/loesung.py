@@ -3,8 +3,8 @@
 zufallszahl = 623
 
 while True:
-    print("Bitte geben Sie eine Zahl zwischen 1 und 1000 ein.")
-    versuch = int(input())
+
+    versuch = int(input("Bitte geben Sie eine Zahl zwischen 1 und 1000 ein.\n"))
 
     if versuch < zufallszahl:
         print("Ihre Zahl ist zu klein")

@@ -1,7 +1,7 @@
 """Block 18 - Vererbung."""
+from abc import ABC, abstractmethod
 
-
-class Tier:
+class Tier(ABC):
     def __init__(self, name, gewicht):
         self.name = name
         self.gewicht = gewicht
@@ -9,8 +9,9 @@ class Tier:
     def fuettern(self):
         self.gewicht += 1
 
+    @abstractmethod
     def laut(self):
-        return "..."
+        pass
 
 
 class Schwein(Tier):
@@ -23,6 +24,7 @@ class Schwein(Tier):
 
 
 class Kuh(Tier):
+
     def laut(self):
         return "Muh!"
 
@@ -36,3 +38,6 @@ print(kuh1.name, kuh1.gewicht, kuh1.laut())
 print(isinstance(schwein1, Schwein))
 print(isinstance(schwein1, Tier))
 print(isinstance(schwein1, Kuh))
+
+#t1 = Tier("Fritz", 10)
+#print(t1.name, t1.gewicht, t1.laut())

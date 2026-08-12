@@ -2,19 +2,22 @@
 
 
 class Schwein:
-    anzahl_schweine = 0
+    _anzahl_schweine = 0
 
     def __init__(self, name="Nobody", gewicht=10):
         self.name = name
         self.gewicht = gewicht
-        Schwein.anzahl_schweine += 1
+        Schwein._anzahl_schweine += 1
+
+    def __del__(self):
+        Schwein._anzahl_schweine -= 1
 
     def fuettern(self):
         self.gewicht += 1
 
     @classmethod
     def anzahl(cls):
-        return cls.anzahl_schweine
+        return cls._anzahl_schweine
 
     @staticmethod
     def ist_realistisches_gewicht(gewicht):
