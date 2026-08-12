@@ -1,10 +1,19 @@
 """Block 6 - Zahlenraten: Uebersetzung von Zahlenraten.java nach Python."""
+def sichere_zahl_eingabe(prompt):
+    while True:
+        eingabe = input(prompt)
+        try:
+            return int(eingabe)
+        except ValueError:
+            print("Das war keine gültige Zahl. Bitte erneut versuchen.")
+
 
 zufallszahl = 623
 
 while True:
 
-    versuch = int(input("Bitte geben Sie eine Zahl zwischen 1 und 1000 ein.\n"))
+
+    versuch = sichere_zahl_eingabe("Bitte geben Sie eine Zahl zwischen 1 und 1000 ein.")
 
     if versuch < zufallszahl:
         print("Ihre Zahl ist zu klein")

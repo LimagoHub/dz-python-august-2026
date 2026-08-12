@@ -1,0 +1,1 @@
+from .JurPerson import JuristischePerson

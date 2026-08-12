@@ -1,11 +1,20 @@
 """Block 19 - Modul mathe_helfer (von den Teilnehmern zu vervollstaendigen)."""
 
-# TODO: quadrat(zahl) definieren (gibt zahl ** 2 zurueck).
 
-# TODO: ist_gerade(zahl) definieren (gibt True/False zurueck).
+def quadrat(zahl):
+    return zahl ** 2
 
-# TODO: durchschnitt(zahlen) definieren (gibt den Durchschnitt einer
-#       Liste von Zahlen zurueck).
 
-# TODO: if __name__ == "__main__": Testblock hinzufuegen, der alle drei
-#       Funktionen aufruft und die Ergebnisse ausgibt.
+def ist_gerade(zahl):
+    return zahl % 2 == 0
+
+
+def durchschnitt(zahlen):
+    return sum(zahlen) / len(zahlen)
+
+
+if __name__ == "__main__":
+    print("Testlauf von mathe_helfer.py:")
+    print(quadrat(4))
+    print(ist_gerade(7))
+    print(durchschnitt([1, 2, 3]))

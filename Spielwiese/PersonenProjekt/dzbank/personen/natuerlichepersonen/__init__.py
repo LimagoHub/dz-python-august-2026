@@ -1,0 +1,1 @@
+from .NatPerson import NatuerlichePersonen

@@ -1,0 +1,2 @@
+from .juristischepersonen import JuristischePerson
+from .natuerlichepersonen import NatuerlichePersonen
